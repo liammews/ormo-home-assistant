@@ -38,5 +38,15 @@ sent from Home Assistant to Ormo apart from those requests.
 
 ## Monitoring the Home Assistant machine itself
 
-That's the Ormo agent's job, not this integration's. On Home Assistant OS, an Ormo Agent app
-is on the way.
+That's what the **Ormo Agent** app is for: it reports the machine running Home Assistant OS
+to Ormo, like the agent does on any other machine.
+
+[![Add the repository to Home Assistant](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2Fliammews%2Formo-home-assistant)
+
+Or in Home Assistant: **Settings → Apps → App store → ⋮ → Repositories**, and add
+`https://github.com/liammews/ormo-home-assistant`. Then install **Ormo Agent**, paste the
+install code from Ormo → Add machine → Home Assistant, and start it. See
+[ormo_agent/DOCS.md](ormo_agent/DOCS.md).
+
+This repository holds both: HACS installs the integration, and Home Assistant's app store
+installs the app.

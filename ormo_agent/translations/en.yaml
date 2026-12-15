@@ -1,0 +1,10 @@
+configuration:
+  server:
+    name: Ormo address
+    description: The address you open Ormo at.
+  install_code:
+    name: Install code
+    description: From Ormo → Add machine → Home Assistant. Used once, to connect this machine.
+  name:
+    name: Name
+    description: How this machine appears in Ormo. Leave empty to use its hostname.

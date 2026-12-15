@@ -1,0 +1,24 @@
+name: Ormo Agent
+version: "0.8.0"
+slug: ormo_agent
+description: Monitor this Home Assistant machine with Ormo
+url: https://github.com/liammews/ormo-home-assistant/tree/main/ormo_agent
+arch:
+  - aarch64
+  - amd64
+init: false
+startup: services
+boot: auto
+# The host's network: its traffic counters and its hostname.
+host_network: true
+# Read-only Supervisor calls, to report the Home Assistant OS version.
+hassio_api: true
+hassio_role: default
+options:
+  server: https://stage.ormo.dev
+  install_code: ""
+  name: ""
+schema:
+  server: url
+  install_code: password?
+  name: str?
