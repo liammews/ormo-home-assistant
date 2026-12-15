@@ -1,0 +1,56 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to Ormo",
+        "description": "Create a read-only API key in Ormo under Settings → API keys, then paste it here.",
+        "data": {
+          "url": "Ormo address",
+          "api_key": "API key"
+        },
+        "data_description": {
+          "url": "The address you open Ormo at.",
+          "api_key": "Starts with ormo_key_. A read-only key is enough."
+        }
+      },
+      "reauth_confirm": {
+        "title": "Ormo needs a new API key",
+        "description": "Ormo at {url} no longer accepts this API key. It may have been revoked. Create a new read-only key in Ormo under Settings → API keys.",
+        "data": {
+          "api_key": "API key"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Couldn't reach Ormo at that address.",
+      "invalid_auth": "Ormo didn't accept that API key.",
+      "unknown": "Something unexpected went wrong. Check the logs."
+    },
+    "abort": {
+      "already_configured": "This Ormo workspace is already set up.",
+      "reauth_successful": "The new API key works.",
+      "wrong_workspace": "That API key is for a different Ormo workspace."
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "status": { "name": "Status" }
+    },
+    "sensor": {
+      "cpu": { "name": "CPU" },
+      "memory": { "name": "RAM" },
+      "memory_used": { "name": "RAM used" },
+      "temperature": { "name": "Temperature" },
+      "gpu": { "name": "GPU" },
+      "network": { "name": "Network" },
+      "network_in": { "name": "Network in" },
+      "network_out": { "name": "Network out" },
+      "uptime": { "name": "Uptime" },
+      "package_updates": { "name": "Package updates" },
+      "disk_used": { "name": "{disk} used" }
+    },
+    "update": {
+      "agent": { "name": "Ormo agent" }
+    }
+  }
+}
