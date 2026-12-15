@@ -1,0 +1,18 @@
+{
+  "entity": {
+    "sensor": {
+      "cpu": { "default": "mdi:cpu-64-bit" },
+      "memory": { "default": "mdi:memory" },
+      "memory_used": { "default": "mdi:memory" },
+      "gpu": { "default": "mdi:expansion-card" },
+      "network": { "default": "mdi:swap-vertical" },
+      "network_in": { "default": "mdi:download-network" },
+      "network_out": { "default": "mdi:upload-network" },
+      "package_updates": { "default": "mdi:package-up" },
+      "disk_used": { "default": "mdi:harddisk" }
+    },
+    "update": {
+      "agent": { "default": "mdi:update" }
+    }
+  }
+}
