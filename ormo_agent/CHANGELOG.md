@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.9.2
+
+- Runs Ormo agent 0.9.2.
+
 ## 0.9.1
 
 - Runs Ormo agent 0.9.1.
