@@ -1,5 +1,5 @@
 name: Ormo Agent
-version: "0.8.0.1"
+version: "0.9.0"
 slug: ormo_agent
 description: Monitor this Home Assistant machine with Ormo
 url: https://github.com/liammews/ormo-home-assistant/tree/main/ormo_agent
