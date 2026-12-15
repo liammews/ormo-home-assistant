@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.8.0.1
+
+- Reports the machine's hostname from Home Assistant, instead of the app container's
+  (e.g. `1a2b3c4d-ormo-agent`).
+
 ## 0.8.0
 
 - First release of the app, running Ormo agent 0.8.0.
